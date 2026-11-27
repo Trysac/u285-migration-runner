@@ -4,8 +4,10 @@ Run versioned SQL migrations against SQLite with a cross-process lock table, che
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-migration-runner
+pip install "git+https://github.com/Trysac/u285-migration-runner"
 ```
 
 The package has no runtime dependencies outside the Python standard library and requires Python >= 3.10.
